@@ -1,0 +1,55 @@
+/* Loans List Specific Styles */
+.loans-list {
+  padding: 2rem;
+}
+
+.loans-list .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.loans-list .filters-section {
+  margin-bottom: 2rem;
+}
+
+.loans-list .filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.loans-list .filters-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.loans-list .action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.loans-list .amount {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+@media (max-width: 768px) {
+  .loans-list {
+    padding: 1rem;
+  }
+
+  .loans-list .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .loans-list .filters-grid {
+    grid-template-columns: 1fr;
+  }
+}

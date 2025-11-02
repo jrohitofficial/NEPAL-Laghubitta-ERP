@@ -1,0 +1,67 @@
+/* Audit Trail Specific Styles */
+.audit-trail {
+  padding: 2rem;
+}
+
+.audit-trail .page-header {
+  margin-bottom: 2rem;
+}
+
+.audit-trail .filters-section {
+  margin-bottom: 2rem;
+}
+
+.audit-trail .search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: var(--background-light);
+  border-radius: 8px;
+}
+
+.audit-trail .search-bar svg {
+  color: var(--text-muted);
+}
+
+.audit-trail .search-bar input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 1rem;
+}
+
+.audit-trail .filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.audit-trail .filters-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.audit-trail .changes-preview {
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .audit-trail {
+    padding: 1rem;
+  }
+
+  .audit-trail .filters-grid {
+    grid-template-columns: 1fr;
+  }
+}

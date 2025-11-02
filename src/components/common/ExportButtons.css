@@ -1,0 +1,21 @@
+.export-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+@media print {
+  .export-buttons {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .export-buttons {
+    width: 100%;
+  }
+  
+  .export-buttons .btn {
+    flex: 1;
+  }
+}

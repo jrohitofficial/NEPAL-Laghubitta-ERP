@@ -1,0 +1,118 @@
+/* NRB Reporting Specific Styles */
+.nrb-reporting {
+  padding: 2rem;
+}
+
+.nrb-reporting .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.nrb-reporting .filters-section {
+  margin-bottom: 2rem;
+}
+
+.nrb-reporting .report-types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.nrb-reporting .report-type-card {
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.nrb-reporting .report-type-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nrb-reporting .report-type-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+
+.nrb-reporting .report-type-card .frequency {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.nrb-reporting .report-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.nrb-reporting .action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nrb-reporting .text-success {
+  color: var(--success-color);
+  display: flex;
+  align-items: center;
+}
+
+.nrb-reporting .text-danger {
+  color: var(--danger-color);
+  display: flex;
+  align-items: center;
+}
+
+.nrb-reporting .text-muted {
+  color: var(--text-muted);
+}
+
+.nrb-reporting .guidelines-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.nrb-reporting .guideline-item {
+  padding: 1rem;
+  background: var(--background-light);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.nrb-reporting .guideline-item h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: var(--primary-color);
+}
+
+.nrb-reporting .guideline-item p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .nrb-reporting {
+    padding: 1rem;
+  }
+
+  .nrb-reporting .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .nrb-reporting .report-types-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nrb-reporting .guidelines-grid {
+    grid-template-columns: 1fr;
+  }
+}

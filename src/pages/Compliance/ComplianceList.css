@@ -1,0 +1,50 @@
+/* Compliance List Specific Styles */
+.compliance-list {
+  padding: 2rem;
+}
+
+.compliance-list .page-header {
+  margin-bottom: 2rem;
+}
+
+.compliance-list .filters-section {
+  margin-bottom: 2rem;
+}
+
+.compliance-list .filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.compliance-list .filters-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.compliance-list .action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.compliance-list .btn-download {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.compliance-list .btn-download:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .compliance-list {
+    padding: 1rem;
+  }
+
+  .compliance-list .filters-grid {
+    grid-template-columns: 1fr;
+  }
+}

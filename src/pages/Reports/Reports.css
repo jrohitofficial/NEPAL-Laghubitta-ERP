@@ -1,0 +1,141 @@
+/* Reports Page Specific Styles */
+.reports-page {
+  padding: 2rem;
+}
+
+.reports-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.reports-page .filters-section {
+  margin-bottom: 2rem;
+}
+
+.reports-page .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.reports-page .stat-card {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.reports-page .stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+.reports-page .stat-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.reports-page .stat-info h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.reports-page .stat-info p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.reports-page .reports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.reports-page .reports-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.reports-page .legend-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.reports-page .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.reports-page .legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.reports-page .compliance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.reports-page .compliance-item {
+  padding: 1rem;
+  background: var(--background-light);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.reports-page .compliance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.reports-page .compliance-header h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 1rem;
+  }
+
+  .reports-page .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .reports-page .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reports-page .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reports-page .compliance-grid {
+    grid-template-columns: 1fr;
+  }
+}
